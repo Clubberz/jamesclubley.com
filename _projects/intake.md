@@ -9,7 +9,8 @@ role: Powertrain lead. I set up the 1D and CFD models and own the intake design.
 team_size: Rice Racing powertrain group (10+ engineers)
 tools: Realis WAVE, ANSYS Fluent, SolidWorks, hand calcs
 status: Designed for the 2027 car. Engine fire-up comes first, on the stock intake.
-image: /assets/img/intake-render-dark.jpg
+image: /assets/img/intake-render.jpg
+dark_image: true
 alt: Intake assembly with air filter, restrictor, diffuser, plenum and runners
 ---
 

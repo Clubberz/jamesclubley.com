@@ -9,7 +9,7 @@ role: Designed the pan in SolidWorks and set up and ran the Fluent slosh simulat
 team_size: Rice Racing powertrain group
 tools: SolidWorks, ANSYS Fluent (VOF, transient)
 status: Second revision in progress
-image: /assets/img/oil-pan-cad-dark.jpg
+image: /assets/img/oil-pan-cad-white.jpg
 alt: SolidWorks model of the oil pan with a baffle box around the pickup
 ---
 

@@ -9,7 +9,7 @@ role: Designed the mounts and chassis tabs.
 team_size: Rice Racing powertrain group
 tools: SolidWorks, hand calcs
 status: Designing the chassis tabs
-image: /assets/img/diff-mounts-dark.jpg
+image: /assets/img/diff-mounts-white.jpg
 alt: Differential carrier plates, sprocket, chain and turnbuckle adjusters
 ---
 

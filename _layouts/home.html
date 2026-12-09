@@ -7,14 +7,14 @@ layout: default
 {% assign other = projects | where: "group", "other" %}
 
 <section class="hero">
-  <img class="hero-img" src="{{ '/assets/img/fsae-car-render-dark.jpg' | relative_url }}" alt="SolidWorks model of the Rice Racing Formula SAE car">
+  <img class="hero-img" src="{{ '/assets/img/fsae-car-render-white.jpg' | relative_url }}" alt="SolidWorks model of the Rice Racing Formula SAE car">
   <div class="hero-text">
     <h1>James Clubley</h1>
     <p>Mechanical engineering student at Rice University, aerospace track. I lead powertrain for Rice Racing's Formula SAE car and spend most of my free time building race cars.</p>
     <p class="hero-note">Looking for 2027 roles in propulsion, aerospace and motorsport.</p>
     <div class="btn-row">
-      <a class="btn" href="#work">See my work</a>
-      <a class="btn btn-ghost" href="{{ site.resume | relative_url }}">Resume (PDF)</a>
+      <a class="btn btn-solid" href="#work">See my work</a>
+      <a class="btn" href="{{ site.resume | relative_url }}">Resume (PDF)</a>
     </div>
   </div>
 </section>
@@ -24,7 +24,7 @@ layout: default
     <h2 class="section-title">Selected work</h2>
     {% for p in featured %}
     <article class="feature{% cycle '', ' flip' %}">
-      <a class="feature-img{% if p.thumb_light %} light{% endif %}" href="{{ p.url | relative_url }}"><img src="{{ p.thumb | default: p.image | relative_url }}" alt="{{ p.alt | default: p.title }}" loading="lazy"></a>
+      <a class="feature-img{% if p.dark_image %} dark{% endif %}" href="{{ p.url | relative_url }}"><img src="{{ p.thumb | default: p.image | relative_url }}" alt="{{ p.alt | default: p.title }}" loading="lazy"></a>
       <div class="feature-text">
         <p class="label">{{ p.team }} &middot; {{ p.when }}</p>
         <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
@@ -43,7 +43,7 @@ layout: default
     <div class="card-grid">
       {% for p in fsae %}
       <a class="card" href="{{ p.url | relative_url }}">
-        <div class="card-img{% if p.thumb_light %} light{% endif %}"><img src="{{ p.thumb | default: p.image | relative_url }}" alt="" loading="lazy"></div>
+        <div class="card-img{% if p.dark_image %} dark{% endif %}"><img src="{{ p.thumb | default: p.image | relative_url }}" alt="" loading="lazy"></div>
         <h3>{{ p.title }}</h3>
         <p>{{ p.result }}</p>
       </a>

@@ -10,7 +10,6 @@ team_size: Rice Racing powertrain group
 tools: MATLAB, hand calcs
 status: Hardware chosen. Stand testing next.
 image: /assets/img/cooling-sweep.jpg
-thumb_light: true
 alt: Heat rejected vs. air mass flow plot
 ---
 

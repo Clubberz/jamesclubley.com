@@ -10,7 +10,6 @@ team_size: Fuel subteam within powertrain
 tools: WAVE fuel-flow map, hand calcs, SolidWorks
 status: Layout set
 image: /assets/img/fuel-system.jpg
-thumb_light: true
 alt: Fuel system block diagram
 ---
 

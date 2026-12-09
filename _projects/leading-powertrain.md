@@ -10,7 +10,6 @@ team_size: 10+ engineers
 tools: Decisions log, design briefs, shared BOM
 status: Building toward the 2027 competition
 image: /assets/img/powertrain-overview.jpg
-thumb_light: true
 alt: Overview of the powertrain package
 ---
 
@@ -24,7 +23,7 @@ The car runs a Honda CBR600RR inline four on gasoline with its built-in gearbox,
 - **Mechanical throttle** instead of electronic throttle control
 - **Off-the-shelf drivetrain parts** wherever they exist
 
-{% include figure.html src="/assets/img/fsae-car-render-dark.jpg" caption="The car with the powertrain packaged in." %}
+{% include figure.html src="/assets/img/fsae-car-render-white.jpg" caption="The car with the powertrain packaged in." %}
 
 ## How we run it
 

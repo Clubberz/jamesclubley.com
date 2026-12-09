@@ -6,16 +6,16 @@
   {% if page.title and page.layout != 'home' %}{% assign t = page.title | append: ' | James Clubley' %}{% else %}{% assign t = 'James Clubley | Mechanical Engineering, Rice University' %}{% endif %}
   <title>{{ t }}</title>
   <meta name="description" content="{{ page.result | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="{{ t }}">
   <meta property="og:description" content="{{ page.result | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
-  <meta property="og:image" content="{{ page.image | default: '/assets/img/fsae-car-render-dark.jpg' | absolute_url }}">
+  <meta property="og:image" content="{{ page.image | default: '/assets/img/fsae-car-render-white.jpg' | absolute_url }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
 <body class="layout-{{ page.layout }}">

@@ -9,8 +9,7 @@ role: Led the exhaust design and reviewed the simulation runs and hand calcs.
 team_size: Rice Racing powertrain group
 tools: Realis WAVE, SolidWorks, hand calcs
 status: Retesting primary length
-image: /assets/img/exhaust-header-2.jpg
-thumb_light: true
+image: /assets/img/exhaust-header-2-white.jpg
 alt: Exhaust header and muffler model
 ---
 

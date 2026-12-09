@@ -9,8 +9,7 @@ role: Lead for the Rice Motorsports prototype build
 team_size: 8-person capstone team
 tools: Realis WAVE, Autodesk Fusion, fabrication
 status: Car runs and drives. Upgrades underway.
-image: /assets/img/boxster-headers.jpg
-thumb_light: true
+image: /assets/img/boxster-headers-white.jpg
 alt: Header design for the Boxster's 2.7 flat six
 ---
 
