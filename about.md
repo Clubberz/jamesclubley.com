@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+subtitle: Mechanical Engineering student at Rice University. Powertrain Lead, Rice Racing Formula SAE.
 ---
 
 {% include figure.html src="/assets/img/surf-1.jpg" caption="Surfing has been part of my life as long as building things has." %}

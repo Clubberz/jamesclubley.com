@@ -1,9 +1,3 @@
 {% assign p = include.post %}
-<div class="entry-meta">
-  <span class="posted-on">Posted on <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%B %-d, %Y' }}</time></span>
-  {% for c in p.categories %}{% assign cat = site.data.categories | where: "name", c | first %}
-  <span class="cat-links">in <a href="{{ '/category/' | append: cat.slug | append: '/' | relative_url }}">{{ c }}</a></span>
-  {% endfor %}
-  {% assign words = p.content | number_of_words %}{% assign mins = words | divided_by: 200 | plus: 1 %}
-  <span class="read-time">{{ mins }} min read</span>
-</div>
+{% assign words = p.content | number_of_words %}{% assign mins = words | divided_by: 200 | plus: 1 %}
+<p class="entry-meta"><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%B %-d, %Y' }}</time><span>{{ mins }} min read</span></p>

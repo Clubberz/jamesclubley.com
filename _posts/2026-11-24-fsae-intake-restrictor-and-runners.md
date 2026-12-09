@@ -1,4 +1,8 @@
 ---
+feature: 2
+hero_image: /assets/img/intake-render-dark.jpg
+hero_fit: tall
+kicker: Formula SAE / Intake
 title: "Designing an Intake Around a 20 mm Restrictor"
 categories: [Formula SAE]
 tags: [FSAE, Intake, WAVE, ANSYS Fluent, CFD, CBR600RR]

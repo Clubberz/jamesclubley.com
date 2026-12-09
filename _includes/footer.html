@@ -1,6 +1,10 @@
 <footer class="site-footer">
-  <div class="wrap">
-    <p>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }} &middot; Houston, TX</p>
-    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top &uarr;</a></p>
-  </div>
+  <ul>
+    <li>James Clubley &copy; {{ site.time | date: '%Y' }}</li>
+    <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+    <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+    <li><a href="{{ '/archives/' | relative_url }}">Archives</a></li>
+    <li><a href="{{ '/tags/' | relative_url }}">Tags</a></li>
+    <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+  </ul>
 </footer>

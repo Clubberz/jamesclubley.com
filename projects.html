@@ -1,20 +1,12 @@
 ---
 layout: page
 title: Projects
+subtitle: Everything on this site, sorted by what it's about.
 permalink: /projects/
 ---
-<p>Everything on this site, sorted by what it's about.</p>
 {% for c in site.data.categories %}
-<h2><a href="{{ '/category/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a></h2>
+<h2 class="cat-heading"><a href="{{ '/category/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a></h2>
 <p class="cat-blurb">{{ c.blurb }}</p>
-<ul class="project-grid">
-  {% for post in site.categories[c.name] %}
-  <li>
-    <a href="{{ post.url | relative_url }}">
-      {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% else %}<span class="no-img">{{ c.name }}</span>{% endif %}
-      <span class="pg-title">{{ post.title }}</span>
-    </a>
-  </li>
-  {% endfor %}
-</ul>
+{% assign cat_posts = site.categories[c.name] %}
+{% include post-list.html posts=cat_posts %}
 {% endfor %}

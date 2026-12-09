@@ -1,4 +1,7 @@
 ---
+feature: 1
+hero_image: /assets/img/diff-mounts-dark.jpg
+kicker: Rice Racing Formula SAE
 title: "Rice Racing Powertrain: How the Whole System Fits Together"
 categories: [Formula SAE]
 tags: [FSAE, CBR600RR, Powertrain, SolidWorks, WAVE]

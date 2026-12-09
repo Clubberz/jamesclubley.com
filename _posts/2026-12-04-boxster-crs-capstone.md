@@ -1,4 +1,7 @@
 ---
+feature: 4
+hero_image: /assets/img/boxster-headers-dark.jpg
+kicker: Senior Design / Collegiate Racing Series
 title: "Senior Design: Turning a 986 Boxster into a CRS Race Car"
 categories: [Race Cars]
 tags: [Porsche, Boxster, Capstone, CRS, WAVE, Fusion]

@@ -2,9 +2,16 @@
 layout: default
 ---
 {% assign cat = site.data.categories | where: "slug", page.slug | first %}
-<header class="archive-header">
-  <h1 class="archive-title">Category: <span>{{ cat.name }}</span></h1>
-  <p>{{ cat.blurb }}</p>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="kicker">Category</p>
+    <h1>{{ cat.name }}</h1>
+    <p class="lede">{{ cat.blurb }}</p>
+  </div>
 </header>
-{% assign cat_posts = site.categories[cat.name] %}
-{% include post-list.html posts=cat_posts %}
+<section class="section section-tight">
+  <div class="wrap">
+    {% assign cat_posts = site.categories[cat.name] %}
+    {% include post-list.html posts=cat_posts %}
+  </div>
+</section>

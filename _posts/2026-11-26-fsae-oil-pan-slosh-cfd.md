@@ -1,4 +1,7 @@
 ---
+feature: 3
+hero_image: /assets/img/oil-pan-cad-dark.jpg
+kicker: Formula SAE / Lubrication
 title: "Designing a Wet-Sump Oil Pan and Simulating Oil Slosh"
 categories: [Formula SAE]
 tags: [FSAE, Oil Pan, ANSYS Fluent, CFD, SolidWorks]

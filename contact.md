@@ -2,6 +2,7 @@
 layout: page
 title: Contact
 permalink: /contact/
+subtitle: Internships, Formula SAE, race cars or composites. I'd like to hear from you.
 ---
 
 The best way to reach me is email. I'm happy to talk about internships, Formula SAE, race car projects, or composites.

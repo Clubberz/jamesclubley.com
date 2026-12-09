@@ -1,4 +1,8 @@
 ---
+feature: 6
+hero_image: /assets/img/surf-2.jpg
+hero_fit: cover
+kicker: Composites / Business
 title: "Clubley Surfboards: Six Years of Composite Fabrication"
 categories: [Composites]
 tags: [Composites, Vacuum Bagging, Resin Infusion, Business]

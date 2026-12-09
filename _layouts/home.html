@@ -1,8 +1,35 @@
 ---
 layout: default
 ---
-{{ content }}
-{% assign sticky = site.posts | where: "sticky", true %}
-{% assign rest = site.posts | where_exp: "p", "p.sticky != true" %}
-{% include post-list.html posts=sticky show_sticky=true %}
-{% include post-list.html posts=rest %}
+<section class="panel panel-intro">
+  <div class="panel-bg fit-contain" style="background-image:url('{{ '/assets/img/fsae-car-render-dark.jpg' | relative_url }}')"></div>
+  <div class="panel-content reveal">
+    <p class="kicker">Mechanical Engineering &middot; Aerospace &middot; Rice University</p>
+    <h1>James Clubley</h1>
+    <p class="lede">Powertrain Lead, Rice Racing Formula SAE. I design, simulate and build race cars, engines and composite parts.</p>
+    <div class="btn-row">
+      <a class="btn" href="#projects">View Projects</a>
+      <a class="btn btn-ghost" href="{{ '/about/' | relative_url }}">About Me</a>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#feature-1" aria-label="Scroll down"></a>
+</section>
+
+{% assign features = site.posts | where_exp: "p", "p.feature" | sort: "feature" %}
+{% for post in features %}
+<section class="panel" id="feature-{{ forloop.index }}">
+  <div class="panel-bg {% if post.hero_fit == 'cover' %}fit-cover{% elsif post.hero_fit == 'tall' %}fit-contain fit-tall{% else %}fit-contain{% endif %}" style="background-image:url('{{ post.hero_image | relative_url }}')"></div>
+  <div class="panel-content reveal">
+    <p class="kicker">{{ post.kicker | default: post.categories.first }}</p>
+    <h2>{{ post.title }}</h2>
+    <a class="btn" href="{{ post.url | relative_url }}">Learn More</a>
+  </div>
+</section>
+{% endfor %}
+
+<section class="section" id="projects">
+  <div class="wrap">
+    <h2 class="section-title reveal">All Projects</h2>
+    {% include post-list.html posts=site.posts %}
+  </div>
+</section>

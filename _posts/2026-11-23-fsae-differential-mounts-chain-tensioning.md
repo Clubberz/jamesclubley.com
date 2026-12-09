@@ -1,4 +1,5 @@
 ---
+hero_image: /assets/img/diff-mounts-dark.jpg
 title: "Differential Mounts and Chain Tensioning"
 categories: [Formula SAE]
 tags: [FSAE, Drivetrain, SolidWorks, Chain Drive]

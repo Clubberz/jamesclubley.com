@@ -1,4 +1,7 @@
 ---
+feature: 5
+hero_image: /assets/img/exhaust-header-2-dark.jpg
+kicker: Formula SAE / Exhaust
 title: "Tuning a 4-2-1 Exhaust with 1D Simulation"
 categories: [Formula SAE]
 tags: [FSAE, Exhaust, WAVE, CBR600RR]
