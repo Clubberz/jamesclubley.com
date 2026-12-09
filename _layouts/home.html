@@ -1,35 +1,87 @@
 ---
 layout: default
 ---
-<section class="panel panel-intro">
-  <div class="panel-bg fit-contain" style="background-image:url('{{ '/assets/img/fsae-car-render-dark.jpg' | relative_url }}')"></div>
-  <div class="panel-content reveal">
-    <p class="kicker">Mechanical Engineering &middot; Aerospace &middot; Rice University</p>
+{% assign projects = site.projects | sort: "order" %}
+{% assign featured = projects | where: "group", "featured" %}
+{% assign fsae = projects | where: "group", "fsae" %}
+{% assign other = projects | where: "group", "other" %}
+
+<section class="hero">
+  <img class="hero-img" src="{{ '/assets/img/fsae-car-render-dark.jpg' | relative_url }}" alt="SolidWorks model of the Rice Racing Formula SAE car">
+  <div class="hero-text">
     <h1>James Clubley</h1>
-    <p class="lede">Powertrain Lead, Rice Racing Formula SAE. I design, simulate and build race cars, engines and composite parts.</p>
+    <p>Mechanical engineering student at Rice University, aerospace track. I lead powertrain for Rice Racing's Formula SAE car and spend most of my free time building race cars.</p>
+    <p class="hero-note">Looking for 2027 roles in propulsion, aerospace and motorsport.</p>
     <div class="btn-row">
-      <a class="btn" href="#projects">View Projects</a>
-      <a class="btn btn-ghost" href="{{ '/about/' | relative_url }}">About Me</a>
+      <a class="btn" href="#work">See my work</a>
+      <a class="btn btn-ghost" href="{{ site.resume | relative_url }}">Resume (PDF)</a>
     </div>
   </div>
-  <a class="scroll-cue" href="#feature-1" aria-label="Scroll down"></a>
 </section>
 
-{% assign features = site.posts | where_exp: "p", "p.feature" | sort: "feature" %}
-{% for post in features %}
-<section class="panel" id="feature-{{ forloop.index }}">
-  <div class="panel-bg {% if post.hero_fit == 'cover' %}fit-cover{% elsif post.hero_fit == 'tall' %}fit-contain fit-tall{% else %}fit-contain{% endif %}" style="background-image:url('{{ post.hero_image | relative_url }}')"></div>
-  <div class="panel-content reveal">
-    <p class="kicker">{{ post.kicker | default: post.categories.first }}</p>
-    <h2>{{ post.title }}</h2>
-    <a class="btn" href="{{ post.url | relative_url }}">Learn More</a>
+<section class="section" id="work">
+  <div class="wrap">
+    <h2 class="section-title">Selected work</h2>
+    {% for p in featured %}
+    <article class="feature{% cycle '', ' flip' %}">
+      <a class="feature-img{% if p.thumb_light %} light{% endif %}" href="{{ p.url | relative_url }}"><img src="{{ p.thumb | default: p.image | relative_url }}" alt="{{ p.alt | default: p.title }}" loading="lazy"></a>
+      <div class="feature-text">
+        <p class="label">{{ p.team }} &middot; {{ p.when }}</p>
+        <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+        <p>{{ p.result }}</p>
+        <p class="tools">{{ p.tools }}</p>
+        <a class="text-link" href="{{ p.url | relative_url }}">Read the write-up</a>
+      </div>
+    </article>
+    {% endfor %}
   </div>
 </section>
-{% endfor %}
 
-<section class="section" id="projects">
+<section class="section section-alt">
   <div class="wrap">
-    <h2 class="section-title reveal">All Projects</h2>
-    {% include post-list.html posts=site.posts %}
+    <h2 class="section-title">More from the FSAE car</h2>
+    <div class="card-grid">
+      {% for p in fsae %}
+      <a class="card" href="{{ p.url | relative_url }}">
+        <div class="card-img{% if p.thumb_light %} light{% endif %}"><img src="{{ p.thumb | default: p.image | relative_url }}" alt="" loading="lazy"></div>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.result }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">Other projects</h2>
+    <ul class="other-list">
+      {% for p in other %}
+      <li>
+        <a href="{{ p.url | relative_url }}">
+          <span class="other-when">{{ p.when }}</span>
+          <span class="other-title">{{ p.title }}</span>
+          <span class="other-sum">{{ p.result }}</span>
+        </a>
+      </li>
+      {% endfor %}
+      <li class="no-link">
+        <span class="other-when">2021</span>
+        <span class="other-title">Solar-powered electric race car</span>
+        <span class="other-sum">Converted a gas go-kart to electric drive with a solar array for a regional solar vehicle competition. Lower rolling resistance, a lower panel mount and a brushless motor made it about 20% more efficient than the previous design.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-alt about-strip">
+  <div class="wrap about-grid">
+    <img src="{{ '/assets/img/james.jpg' | relative_url }}" alt="James Clubley kiteboarding" loading="lazy">
+    <div>
+      <h2 class="section-title">About</h2>
+      <p>I started a surfboard business when I was 15 and ran it for six years. Building composite boards for paying customers taught me most of what I know about making things. At Rice I'm studying mechanical engineering with an aerospace concentration and an Engineering Design minor.</p>
+      <p>Outside of class I'm usually at the Formula SAE shop, working on one of the Rice Motorsports cars, or out on the water.</p>
+      <a class="text-link" href="{{ '/about/' | relative_url }}">More about me</a>
+    </div>
   </div>
 </section>

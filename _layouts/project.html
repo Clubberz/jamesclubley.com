@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign projects = site.projects | sort: "order" %}
+{% for p in projects %}{% if p.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign next_idx = idx | plus: 1 %}{% assign next = projects[next_idx] %}{% unless next %}{% assign next = projects[0] %}{% endunless %}
+
+<article class="project">
+  <header class="project-head wrap">
+    <a class="back" href="{{ '/#work' | relative_url }}">&larr; All work</a>
+    <p class="label">{{ page.team }} &middot; {{ page.when }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="result">{{ page.result }}</p>
+  </header>
+
+  {% if page.image %}
+  <div class="project-hero{% if page.thumb_light %} light{% endif %}">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.alt | default: page.title }}">
+  </div>
+  {% endif %}
+
+  <div class="wrap project-layout">
+    <aside class="facts">
+      <dl>
+        {% if page.role %}<dt>My role</dt><dd>{{ page.role }}</dd>{% endif %}
+        {% if page.team_size %}<dt>Team</dt><dd>{{ page.team_size }}</dd>{% endif %}
+        {% if page.tools %}<dt>Tools</dt><dd>{{ page.tools }}</dd>{% endif %}
+        {% if page.status %}<dt>Status</dt><dd>{{ page.status }}</dd>{% endif %}
+      </dl>
+    </aside>
+    <div class="prose">
+      {{ content }}
+    </div>
+  </div>
+
+  <nav class="next-project wrap">
+    <a href="{{ next.url | relative_url }}"><span class="label">Next project</span>{{ next.title }} &rarr;</a>
+  </nav>
+</article>

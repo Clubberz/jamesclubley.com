@@ -1,3 +1,0 @@
-{% assign p = include.post %}
-{% assign words = p.content | number_of_words %}{% assign mins = words | divided_by: 200 | plus: 1 %}
-<p class="entry-meta"><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%B %-d, %Y' }}</time><span>{{ mins }} min read</span></p>

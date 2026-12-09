@@ -1,26 +1,12 @@
 <header class="site-header">
   <a class="wordmark" href="{{ '/' | relative_url }}">James Clubley</a>
-  <nav class="main-nav" aria-label="Main menu">
+  <button class="menu-toggle" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+  <nav aria-label="Main">
     <ul class="menu">
-      <li><a href="{{ '/category/formula-sae/' | relative_url }}">Formula SAE</a></li>
-      <li><a href="{{ '/category/race-cars/' | relative_url }}">Race Cars</a></li>
-      <li><a href="{{ '/projects/' | relative_url }}">Projects</a></li>
+      <li><a href="{{ '/#work' | relative_url }}">Work</a></li>
       <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-      <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+      <li><a href="{{ site.resume | relative_url }}">Resume</a></li>
+      <li><a href="{{ '/#contact' | relative_url }}">Contact</a></li>
     </ul>
   </nav>
-  <button class="menu-toggle" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
-  <div class="drawer" aria-hidden="true">
-    <ul>
-      <li><a href="{{ '/' | relative_url }}">Home</a></li>
-      {% for c in site.data.categories %}
-      <li><a href="{{ '/category/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a></li>
-      {% endfor %}
-      <li><a href="{{ '/projects/' | relative_url }}">All Projects</a></li>
-      <li><a href="{{ '/archives/' | relative_url }}">Archives</a></li>
-      <li><a href="{{ '/about/' | relative_url }}">About</a></li>
-      <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
-      <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
-    </ul>
-  </div>
 </header>

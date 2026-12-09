@@ -2,31 +2,58 @@
 layout: page
 title: About
 permalink: /about/
-subtitle: Mechanical Engineering student at Rice University. Powertrain Lead, Rice Racing Formula SAE.
 ---
 
-{% include figure.html src="/assets/img/surf-1.jpg" caption="Surfing has been part of my life as long as building things has." %}
+<div class="about-top">
+<img src="{{ '/assets/img/james.jpg' | relative_url }}" alt="James Clubley kiteboarding">
+<div markdown="1">
 
-I'm James Clubley, a Mechanical Engineering student at Rice University in Houston with an aerospace concentration and a minor in Engineering Design. I'm finishing my undergrad in 2027 and plan to stay on for Rice's fifth-year master's in mechanical engineering.
+I'm a mechanical engineering student at Rice University with an aerospace concentration and a minor in Engineering Design.
 
-Most of my time goes into race cars. I lead the powertrain group on Rice Racing's Formula SAE car, which runs a Honda CBR600RR engine, and I hold a lead engineering role at Rice Motorsports, where my capstone team is turning a 2004 Porsche Boxster into a Collegiate Racing Series car. I also do the engineering and prep on a Cup Spec MX-5 that races in CRS.
+Most of my engineering has happened in a shop. I started building composite surfboards for customers at 15, and these days I lead powertrain for Rice Racing's Formula SAE car, which I helped found, and work on the Rice Motorsports race cars.
 
-Before any of that, I started a composite fabrication business at 15, building surfboards with vacuum bagging and resin infusion, and ran it for six years. That's where I learned to make real parts, quote real jobs, and fix my own mistakes. This past summer I worked as an undergraduate researcher in Rice's Tribomechadynamics Lab.
+I'm looking for 2027 roles in propulsion, aerospace and motorsport. Long term I want to work on rocket propulsion.
 
-I'm looking for internships in aerospace, defense, and propulsion. Long term I want to work on rocket propulsion.
+<a class="btn" href="{{ site.resume | relative_url }}">Resume (PDF)</a>
 
-## What I work with
+</div>
+</div>
 
-**CAD:** SolidWorks (including Routing and Electrical), Siemens NX, Autodesk Fusion, Onshape
+## Experience
 
-**Simulation:** Realis WAVE (1D engine), ANSYS Fluent (CFD), ANSYS structural, StarCCM+, SolidWorks Simulation, MATLAB, Simulink
+<div class="timeline" markdown="1">
 
-**Fabrication:** composite layup (vacuum bagging, resin infusion), MIG welding, CNC machining, 3D printing, wiring harnesses
+**Powertrain Lead, Rice Racing (Formula SAE)** <span class="when">Sep 2025 to present</span>
+Founding member. I lead a group of 10+ engineers designing, building and validating the powertrain for the 2027 competition car: intake, exhaust, fuel, cooling, lubrication and drivetrain.
 
-**Programming:** Python, MATLAB, C++, Arduino
+**Lead Engineer, Rice Motorsports (Collegiate Racing Series)** <span class="when">Jan 2026 to present</span>
+Founding member. I run setup, prep and data for our Spec MX-5, which took P3 at Road Atlanta and P2 at NCM Motorsports Park in the first CRS national championship. I also lead the Boxster prototype build, which is my senior design project.
 
-**Engine management:** MoTeC M130, MegaSquirt
+**Undergraduate Researcher, Tribomechadynamics Lab, Rice** <span class="when">May to Aug 2026</span>
+Studied how heating changes the vibration of beams for aerospace structures. I designed the test fixtures and an electromagnetic heater for the specimens.
 
-## Get in touch
+**Founder and Owner, Clubley Surfboards** <span class="when">Jun 2019 to Sep 2025</span>
+Built vacuum-bagged and resin-infused composite boards for customers and ran the business end myself.
 
-Email me at [jtc12@rice.edu](mailto:jtc12@rice.edu) or see the [contact page]({{ '/contact/' | relative_url }}).
+</div>
+
+## Education
+
+**Rice University**, Houston, TX
+B.S. Mechanical Engineering, aerospace concentration. Minor in Engineering Design.
+
+Coursework includes fluid mechanics, thermodynamics, mechanics of materials, machine design, aerospace composites, and prototyping and fabrication.
+
+## Tools
+
+**CAD:** SolidWorks (including Routing and Electrical), CATIA, Siemens NX, Fusion, Onshape, Inventor, AutoCAD
+
+**Analysis:** ANSYS Fluent and Mechanical, Star-CCM+, Realis WAVE, Amesim, Simulink, MATLAB
+
+**Making things:** CNC machining, MIG welding, composite layup, 3D printing, GD&T, PCB design
+
+**Code:** Python, MATLAB, C++, Arduino
+
+## Outside of engineering
+
+Kiteboarding, foiling, surfing, triathlons, cycling and old motorcycles.

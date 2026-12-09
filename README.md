@@ -21,27 +21,34 @@ Personal portfolio site, built with Jekyll and hosted on GitHub Pages.
    Delete any old A records or "parking" records for `@` first.
 6. Once DNS has updated (minutes to a few hours), go back to **Settings > Pages** and tick **Enforce HTTPS**.
 
-## Add a new post
+## Add or edit a project
 
-Create a file in `_posts/` named `YYYY-MM-DD-short-title.md`:
+Each project is one file in `_projects/`. Copy an existing one and change the top section:
 
-```markdown
+```yaml
 ---
-title: "My New Project"
-categories: [Formula SAE]        # one of: Formula SAE, Race Cars, Composites, Motorcycles
-tags: [FSAE, CFD]
-image: /assets/img/my-photo.jpg  # optional featured image
-summary: "One or two sentences shown on the home page."
+title: Short, plain title
+group: featured        # featured, fsae, or other (sets where it shows on the home page)
+order: 5               # position within its group
+team: Rice Racing FSAE
+when: Spring 2027
+result: "One or two sentences with the outcome and a number."
+role: What you personally did.
+team_size: Who else was involved
+tools: Software and methods used
+status: Where it stands now
+image: /assets/img/my-image.jpg   # optional
+thumb_light: true                 # set for images with a white background
 ---
-
-Write the post here in Markdown.
-
-{% include figure.html src="/assets/img/another.jpg" caption="Caption text" %}
 ```
 
-Put images in `assets/img/`. Add `thumb_fit: contain` for wide diagrams so the home page thumbnail isn't cropped, and `show_image: false` to hide the featured image at the top of the post.
+Then write the body in Markdown under "The problem", "What I did", "Results" and "What's next". Add images with:
 
-To add a category, add it to `_data/categories.yml` and copy one of the folders in `category/`, changing the `slug`.
+```
+{% include figure.html src="/assets/img/photo.jpg" caption="Caption" light=true size="md" %}
+```
+
+Put images in `assets/img/`. To update the resume, replace `assets/docs/James_Clubley_Resume.pdf` with a new file of the same name.
 
 ## Preview locally (optional)
 

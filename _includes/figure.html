@@ -1,4 +1,4 @@
-<figure class="wp-figure{% if include.size %} size-{{ include.size }}{% endif %}">
-  <a href="{{ include.src | relative_url }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | strip_html | escape }}" loading="lazy"></a>
+<figure class="fig{% if include.size %} fig-{{ include.size }}{% endif %}{% if include.light %} fig-light{% endif %}">
+  <img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | strip_html | escape }}" loading="lazy">
   {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
 </figure>

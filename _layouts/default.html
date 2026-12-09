@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% if page.title and page.layout != 'home' %}{% assign t = page.title | append: ' | ' | append: site.title %}{% else %}{% assign t = site.title | append: ' | ' | append: site.tagline %}{% endif %}
+  {% if page.title and page.layout != 'home' %}{% assign t = page.title | append: ' | James Clubley' %}{% else %}{% assign t = 'James Clubley | Mechanical Engineering, Rice University' %}{% endif %}
   <title>{{ t }}</title>
-  <meta name="description" content="{{ page.summary | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <meta name="description" content="{{ page.result | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
   <meta name="theme-color" content="#000000">
   <meta property="og:title" content="{{ t }}">
-  <meta property="og:description" content="{{ page.summary | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
-  <meta property="og:image" content="{{ page.hero_image | default: page.image | default: '/assets/img/fsae-car-render-dark.jpg' | absolute_url }}">
+  <meta property="og:description" content="{{ page.result | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <meta property="og:image" content="{{ page.image | default: '/assets/img/fsae-car-render-dark.jpg' | absolute_url }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
 </head>
@@ -32,14 +32,9 @@
         b.classList.toggle('nav-open');
         this.setAttribute('aria-expanded', b.classList.contains('nav-open'));
       });
-      function onScroll() { h.classList.toggle('scrolled', window.scrollY > 40); }
+      document.querySelectorAll('.menu a').forEach(function (a) { a.addEventListener('click', function () { b.classList.remove('nav-open'); }); });
+      function onScroll() { h.classList.toggle('scrolled', window.scrollY > 30); }
       window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
-      if ('IntersectionObserver' in window) {
-        var io = new IntersectionObserver(function (es) {
-          es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-        }, { threshold: 0.15 });
-        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-      } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
     })();
   </script>
 </body>

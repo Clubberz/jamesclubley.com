@@ -1,26 +1,34 @@
 title: James Clubley
-tagline: Mechanical engineering, race cars, and the things I build
+tagline: Mechanical Engineering, Rice University
 description: >-
-  Engineering portfolio of James Clubley, Mechanical Engineering student at Rice University
-  (aerospace concentration). Formula SAE powertrain, race car builds, and composites.
+  Engineering portfolio of James Clubley, Mechanical Engineering (Aerospace) at Rice University.
+  Formula SAE powertrain, race car builds, and composites.
 url: "https://jamesclubley.com"
 baseurl: ""
 
 author:
   name: James Clubley
-  email: jtc12@rice.edu
+  email: jamestjclubley@gmail.com
+  school_email: jtc12@rice.edu
   github: clubberz
+  linkedin: https://www.linkedin.com/in/james-clubley-998ba9165
 
-permalink: /:year/:month/:title/
+resume: /assets/docs/James_Clubley_Resume.pdf
+
 markdown: kramdown
 timezone: America/Chicago
+
+collections:
+  projects:
+    output: true
+    permalink: /work/:name/
 
 defaults:
   - scope:
       path: ""
-      type: posts
+      type: projects
     values:
-      layout: post
+      layout: project
 
 exclude:
   - README.md

@@ -1,10 +1,16 @@
-<footer class="site-footer">
-  <ul>
-    <li>James Clubley &copy; {{ site.time | date: '%Y' }}</li>
-    <li><a href="mailto:{{ site.author.email }}">Email</a></li>
-    <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
-    <li><a href="{{ '/archives/' | relative_url }}">Archives</a></li>
-    <li><a href="{{ '/tags/' | relative_url }}">Tags</a></li>
-    <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
-  </ul>
+<footer class="site-footer" id="contact">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>Get in touch</h2>
+      <p>The fastest way to reach me is email. I'm glad to talk about internships, Formula SAE, or anything on this site.</p>
+      <p class="footer-email"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="{{ site.resume | relative_url }}">Resume (PDF)</a></li>
+      <li><a href="{{ site.author.linkedin }}">LinkedIn</a></li>
+      <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+      <li><a href="mailto:{{ site.author.school_email }}">{{ site.author.school_email }}</a></li>
+    </ul>
+  </div>
+  <p class="wrap footer-small">James Clubley &middot; Houston, TX &middot; {{ site.time | date: '%Y' }}</p>
 </footer>
