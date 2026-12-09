@@ -1,0 +1,13 @@
+# Each post uses one of these names in its "categories:" front matter.
+- name: Formula SAE
+  slug: formula-sae
+  blurb: Powertrain work on Rice Racing's CBR600RR-powered Formula SAE car.
+- name: Race Cars
+  slug: race-cars
+  blurb: The Boxster capstone, the CRS Miata, and my 944.
+- name: Composites
+  slug: composites
+  blurb: Surfboards, sandwich cores, and other layup work.
+- name: Motorcycles
+  slug: motorcycles
+  blurb: Bikes I have rebuilt and modified.

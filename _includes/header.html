@@ -1,0 +1,33 @@
+<header class="site-header">
+  <div class="wrap branding">
+    <a class="site-logo" href="{{ '/' | relative_url }}" aria-hidden="true" tabindex="-1">JC</a>
+    <div>
+      <p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+      <p class="site-description">{{ site.tagline }}</p>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Main menu">
+    <div class="wrap">
+      <button class="menu-toggle" aria-expanded="false">&#9776; Menu</button>
+      <ul class="menu">
+        <li{% if page.url == '/' %} class="current"{% endif %}><a href="{{ '/' | relative_url }}">Home</a></li>
+        <li{% if page.url == '/about/' %} class="current"{% endif %}><a href="{{ '/about/' | relative_url }}">About</a></li>
+        <li class="has-sub{% if page.layout == 'category' %} current{% endif %}">
+          <a href="{{ '/projects/' | relative_url }}">Projects</a>
+          <ul class="sub-menu">
+            {% for c in site.data.categories %}
+            <li><a href="{{ '/category/' | append: c.slug | append: '/' | relative_url }}">{{ c.name }}</a></li>
+            {% endfor %}
+          </ul>
+        </li>
+        <li{% if page.url == '/archives/' %} class="current"{% endif %}><a href="{{ '/archives/' | relative_url }}">Archives</a></li>
+        <li{% if page.url == '/contact/' %} class="current"{% endif %}><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  {% if page.layout == 'home' %}
+  <div class="header-image">
+    <img src="{{ '/assets/img/fsae-car-render.jpg' | relative_url }}" alt="SolidWorks render of the Rice Racing Formula SAE car">
+  </div>
+  {% endif %}
+</header>

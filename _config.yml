@@ -1,0 +1,29 @@
+title: James Clubley
+tagline: Mechanical engineering, race cars, and the things I build
+description: >-
+  Engineering portfolio of James Clubley, Mechanical Engineering student at Rice University
+  (aerospace concentration). Formula SAE powertrain, race car builds, and composites.
+url: "https://jamesclubley.com"
+baseurl: ""
+
+author:
+  name: James Clubley
+  email: jtc12@rice.edu
+  github: clubberz
+
+permalink: /:year/:month/:title/
+markdown: kramdown
+timezone: America/Chicago
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

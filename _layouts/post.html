@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<article class="entry entry-single">
+  <header class="entry-header">
+    <h1 class="entry-title">{{ page.title }}</h1>
+    {% include entry-meta.html post=page %}
+  </header>
+  {% if page.image and page.show_image != false %}
+  <div class="post-thumbnail"><img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}"></div>
+  {% endif %}
+  <div class="entry-content">
+    {{ content }}
+  </div>
+  {% if page.tags.size > 0 %}
+  <footer class="entry-footer">
+    <span class="tags-links">Tagged:
+      {% for t in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ t | slugify }}">{{ t }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
+    </span>
+  </footer>
+  {% endif %}
+</article>
+
+<div class="author-box">
+  <img src="{{ '/assets/img/james.jpg' | relative_url }}" alt="">
+  <div>
+    <h2>James Clubley</h2>
+    <p>Mechanical Engineering student at Rice University and Powertrain Lead for Rice Racing Formula SAE. <a href="{{ '/about/' | relative_url }}">More about me</a> or <a href="{{ '/contact/' | relative_url }}">get in touch</a>.</p>
+  </div>
+</div>
+
+<nav class="post-navigation" aria-label="Posts">
+  {% if page.previous %}<a class="nav-previous" href="{{ page.previous.url | relative_url }}"><span>&larr; Previous</span>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+  {% if page.next %}<a class="nav-next" href="{{ page.next.url | relative_url }}"><span>Next &rarr;</span>{{ page.next.title }}</a>{% endif %}
+</nav>

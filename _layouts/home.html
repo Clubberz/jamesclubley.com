@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{{ content }}
+{% assign sticky = site.posts | where: "sticky", true %}
+{% assign rest = site.posts | where_exp: "p", "p.sticky != true" %}
+{% include post-list.html posts=sticky show_sticky=true %}
+{% include post-list.html posts=rest %}

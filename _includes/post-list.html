@@ -1,0 +1,14 @@
+{% for post in include.posts %}
+<article class="entry entry-summary{% if post.sticky and include.show_sticky %} sticky{% endif %}">
+  {% if post.image %}
+  <a class="entry-thumb{% if post.thumb_fit == 'contain' %} fit-contain{% endif %}" href="{{ post.url | relative_url }}"><img src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" loading="lazy"></a>
+  {% endif %}
+  <div class="entry-body">
+    {% if post.sticky and include.show_sticky %}<span class="sticky-label">Featured</span>{% endif %}
+    <h2 class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    {% include entry-meta.html post=post %}
+    <div class="entry-excerpt"><p>{{ post.summary | default: post.excerpt | strip_html | truncatewords: 55 }}</p></div>
+    <a class="more-link" href="{{ post.url | relative_url }}">Continue reading<span class="screen-reader"> {{ post.title }}</span> &rarr;</a>
+  </div>
+</article>
+{% endfor %}
